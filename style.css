@@ -242,6 +242,26 @@ nav {
     font-family: 'Courier Prime', monospace;
 }
 
+.contact-form {
+    margin-top: 16px;
+    padding: 8px 0;
+}
+
+.form-link {
+    color: #555;
+    text-decoration: underline;
+    text-decoration-color: #ccc;
+    text-underline-offset: 2px;
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.95em;
+    transition: all 0.2s ease;
+}
+
+.form-link:hover {
+    color: #333;
+    text-decoration-color: #999;
+}
+
 /* Podcast grid */
 .podcast-grid {
     display: grid;
