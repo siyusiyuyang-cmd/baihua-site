@@ -15,14 +15,6 @@ In service of our mission, Baihua helps prospective creators launch their projec
 我们从零到一帮助创作者启动他们的项目：涵盖创意孵化、品牌打造、制作、分发与受众增长。我们也为现有播客提供咨询服务，包括内容策略、制作流程与社区运营。我们致力于培育并多元化中文播客生态，鼓励能够丰富华人社群的高质量讨论。
 
 ### Podcasts
-[美轮美换](https://podcast.theamericanroulette.com/)
-![the american roulette](logo/podcast_cover/mlmh.png)
-- 一档深入探讨当今美国政治的中文播客
-- RSS: https://podcast.theamericanroulette.com/feed/audio.xml
-- Apple Podcast: https://podcasts.apple.com/us/podcast/%E7%BE%8E%E8%BD%AE%E7%BE%8E%E6%8D%A2-the-american-roulette/id1704770003
-- 小宇宙: https://www.xiaoyuzhoufm.com/podcast/64ed5a21cac4cc8d15e25bd1
-- Spotify: https://open.spotify.com/show/3UdZQfVRCti7iHReUgsxwU?si=NNK0DBKiSiCg6qzMBk0cRA&nd=1&dlsi=6444672f691c4427
-
 [疲惫娇娃](https://cyberpinkfm.xyz/)
 ![cyberpink](logo/podcast_cover/cbpk.jpg)
 - 从荧幕聊到宇宙深处的泛文化播客
